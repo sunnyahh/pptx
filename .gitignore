@@ -1,0 +1,32 @@
+# Local sources and drafts
+*.pdf
+~$*
+*-前2页.pptx
+/sample07/
+/tmp/
+/full07/*.pptx
+/full07/slide-*.png
+/full07/test-*.png
+/full07/content.txt
+/full07/check.ps1
+
+# Keep only the theme helper used by the build and its license.
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/pptx/
+/.agents/skills/pptx/*
+!/.agents/skills/pptx/LICENSE.txt
+!/.agents/skills/pptx/scripts/
+/.agents/skills/pptx/scripts/*
+!/.agents/skills/pptx/scripts/apply_theme.js
+/.codebuddy/
+/.codex/
+node_modules/
+__pycache__/
+.venv/
+.env*
+*.pem
+*.key
+*.pfx
+Thumbs.db
